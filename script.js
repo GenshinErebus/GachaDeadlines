@@ -85,11 +85,11 @@ const eventDatabase = {
                 id: "gi_011",
                 name: "Encounter: Interlude of the Long Journey",
                 endDate: "2026-12-15T14:00:00Z"
-            },
+            },            
             {
-                id: "gi_012",
-                name: "Stress Block Smashing Project",
-                endDate: "2026-11-30T03:00:00Z"
+                id: "gi_013",
+                name: "Frames of Fierce Splendor",
+                endDate: "2026-12-07T03:00:00Z"
             },
             // Trial
             {
@@ -157,7 +157,7 @@ const eventDatabase = {
             {
                 id: "hsr_005",
                 name: "Pure Fiction (Period)",
-                endDate: "2026-11-30T03:00:00Z"
+                endDate: "2027-01-11T03:00:00Z"
             },
             {
                 id: "hsr_006",
@@ -167,7 +167,7 @@ const eventDatabase = {
             {
                 id: "hsr_007",
                 name: "Currency Wars: Voyage Into the Canvas (Period)",
-                endDate: "2026-11-30T03:00:00Z"
+                endDate: "2026-12-07T03:00:00Z"
             },
             {
                 id: "hsr_008",
@@ -182,7 +182,7 @@ const eventDatabase = {
             {
                 id: "hsr_010",
                 name: "Divergent Universe: Arcadian Chronicles (Period)",
-                endDate: "2026-11-30T03:00:00Z"
+                endDate: "2026-12-07T03:00:00Z"
             },
             {
                 id: "hsr_011",
@@ -247,12 +247,7 @@ const eventDatabase = {
                 id: "zzz_001",
                 name: "All-New Program",
                 endDate: "2026-12-01T03:00:00Z"
-            },
-            {
-                id: "zzz_002",
-                name: "Angels Support Operation",
-                endDate: "2026-11-30T03:00:00Z"
-            },
+            },           
             {
                 id: "zzz_003",
                 name: "Deadly Assault (Period)",
@@ -262,27 +257,12 @@ const eventDatabase = {
                 id: "zzz_004",
                 name: "Annihilation Simulacram",
                 endDate: "2026-12-02T03:00:00Z"
-            },
-            {
-                id: "zzz_005",
-                name: "Spooky Funhouse Tales",
-                endDate: "2026-11-30T03:00:00Z"
-            },
+            },           
             {
                 id: "zzz_006",
                 name: "Enigma of the Labyrinth: Spooky Trial",
                 endDate: "2026-12-02T03:00:00Z"
-            },
-            {
-                id: "zzz_007",
-                name: "Repair! Drifting Art",
-                endDate: "2026-11-30T03:00:00Z"
-            },
-            {
-                id: "zzz_008",
-                name: "Trails of the Hobbling Crow",
-                endDate: "2026-11-30T03:00:00Z"
-            },
+            },          
             {
                 id: "zzz_009",
                 name: "The Final Battle Before Dawn",
@@ -292,17 +272,7 @@ const eventDatabase = {
                 id: "zzz_010",
                 name: "Enigma of the Labyrinth: Spooky Trial",
                 endDate: "2026-12-02T03:00:00Z"
-            },
-            {
-                id: "zzz_011",
-                name: "Data Bounty: Combat Simulation",
-                endDate: "2026-11-30T03:00:00Z"
-            },
-             {
-                id: "zzz_012",
-                name: "To the End, Alone",
-                endDate: "2026-11-30T03:00:00Z"
-            },
+            },            
             // Trial
             {
                 id: "zzz_013",
@@ -413,47 +383,12 @@ const eventDatabase = {
                 endDate: "2026-09-08T07:00:00Z"
             }
         ],
-        events: [
-            {
-                id: "dna_001",
-                name: "As Tomorrow Nears",
-                endDate: "2026-11-30T16:00:00Z"
-            },
-            {
-                id: "dna_002",
-                name: "Anniversary Splendor",
-                endDate: "2026-11-30T16:00:00Z"
-            },
-            {
-                id: "dna_003",
-                name: "Traces in the Sand",
-                endDate: "2026-11-30T16:00:00Z"
-            },
-            {
-                id: "dna_004",
-                name: "Silken Serenade",
-                endDate: "2026-11-30T16:00:00Z"
-            },
-            {
-                id: "dna_005",
-                name: "Vibrant Strokes",
-                endDate: "2026-11-30T16:00:00Z"
-            },
+        events: [           
             {
                 id: "dna_006",
                 name: "Atelier of Candy Dreams",
                 endDate: "2026-12-21T16:00:00Z"
-            },
-            {
-                id: "dna_007",
-                name: "The Flame She'll Be",
-                endDate: "2026-11-30T16:00:00Z"
-            },
-            {
-                id: "dna_008",
-                name: "Fading Echoes Adrift",
-                endDate: "2026-11-30T16:00:00Z"
-            },
+            },           
             {
                 id: "dna_009",
                 name: "Where the Whistle Calls",
@@ -463,32 +398,17 @@ const eventDatabase = {
                 id: "dna_011",
                 name: "Immersive Theatre Ensemble Act",
                 endDate: "2026-12-03T16:00:00Z"
-            },
-             {
-                id: "dna_012",
-                name: "Phoxhunter Summit Apex Rankings",
-                endDate: "2026-11-27T23:00:00Z"
-            },
-            {
-                id: "dna_013",
-                name: "Immersive Theatre Legends of the Brave",
-                endDate: "2026-11-30T16:00:00Z"
-            },
+            },                        
             {
                 id: "dna_014",
                 name: "Treasure Hunt Trials",
                 endDate: "2026-12-01T04:00:00Z"
-            },            
-            {
-                id: "dna_016",
-                name: "Wishen's Daring Adventures",
-                endDate: "2026-11-30T16:00:00Z"
-            },
+            },    
             {
                 id: "dna_017",
                 name: "Phoxhunter Summit",
                 endDate: "2026-12-05T04:00:00Z"
-            },
+            } /* , 
             // Banner 
             {
                 id: "dna_018",
@@ -501,7 +421,7 @@ const eventDatabase = {
                 name: "Limited-Time Rerun",
                 endDate: "2026-11-30T16:00:00Z",
                 banner: true
-            }
+            }  */
         ]
     },
     nte: {
@@ -636,12 +556,7 @@ const eventDatabase = {
                 id: "rev_007",
                 name: "Focused Flashback",
                 endDate: "2026-12-17T10:00:00Z"
-            },
-            {
-                id: "rev_008",
-                name: "Double Echoes",
-                endDate: "2026-11-30T10:00:00Z"
-            },
+            },            
             // Banner           
             {
                 id: "rev_017",
