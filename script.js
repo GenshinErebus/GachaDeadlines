@@ -74,7 +74,7 @@ const eventDatabase = {
             {
                 id: "gi_009",
                 name: "Imaginarium Theater (Period)",
-                endDate: "2026-12-01T03:00:00Z"
+                endDate: "2027-01-01T03:00:00Z"
             },
             {
                 id: "gi_010",
@@ -203,7 +203,7 @@ const eventDatabase = {
             {
                 id: "hsr_015",
                 name: "Aptitude Showcase",
-                endDate: "2026-12-02T11:00:00Z"
+                endDate: "2026-12-22T14:00:00Z"
             },
             // Banner
             {
@@ -215,7 +215,7 @@ const eventDatabase = {
             {
                 id: "hsr_017",
                 name: "Character Event Warp (Rerun)",
-                endDate: "2026-12-02T11:00:00Z",
+                endDate: "2026-12-22T14:00:00Z",
                 banner: true
             },
             {
@@ -227,7 +227,7 @@ const eventDatabase = {
             {
                 id: "hsr_019",
                 name: "Light Cone Event Warp (Rerun)",
-                endDate: "2026-12-02T11:00:00Z",
+               endDate: "2026-12-22T14:00:00Z",
                 banner: true
             }
         ]
@@ -245,63 +245,68 @@ const eventDatabase = {
         events: [
             {
                 id: "zzz_001",
-                name: "All-New Program",
-                endDate: "2026-12-01T03:00:00Z"
+                name: "Lost in a Theatrical Dream",
+                endDate: "2027-01-12T03:00:00Z"
             },           
             {
                 id: "zzz_003",
                 name: "Deadly Assault (Period)",
-                endDate: "2026-12-02T03:00:00Z"
+                endDate: "2026-12-18T03:00:00Z"
             },
             {
                 id: "zzz_004",
-                name: "Annihilation Simulacram",
-                endDate: "2026-12-02T03:00:00Z"
+                name: "Opening Act: Enter the Knight",
+                endDate: "2027-01-13T03:00:00Z"
             },           
             {
                 id: "zzz_006",
-                name: "Enigma of the Labyrinth: Spooky Trial",
-                endDate: "2026-12-02T03:00:00Z"
+                name: "Enigma of the Labyrinth: Auction Tycoon",
+                endDate: "2027-01-13T03:00:00Z"
             },          
             {
                 id: "zzz_009",
-                name: "The Final Battle Before Dawn",
-                endDate: "2026-12-01T03:00:00Z"
+                name: "Potential Hypothesis: Thundering Feather",
+                endDate: "2027-01-13T03:00:00Z"
             },
             {
                 id: "zzz_010",
-                name: "Enigma of the Labyrinth: Spooky Trial",
-                endDate: "2026-12-02T03:00:00Z"
-            },            
+                name: "Enigma of the Labyrinth: Dark Dungeon Survival",
+                endDate: "2027-01-13T03:00:00Z"
+            },
+             {
+                id: "zzz_011",
+                name: "Return to Ridu: Dreams Reborn",
+                endDate: "2027-01-13T03:00:00Z"
+            },             
             // Trial
             {
                 id: "zzz_013",
                 name: "The Final Callback",
-                endDate: "2026-12-01T03:00:00Z"
+                endDate: "2027-01-12T03:00:00Z"
             },
             // Banner
             {
                 id: "zzz_014",
                 name: "Channel Exclusive",
-                endDate: "2026-12-01T03:00:00Z",
+                endDate: "2027-01-12T03:00:00Z",
                 banner: true
             },
             {
                 id: "zzz_015",
                 name: "Channel Exclusive 2",
-                endDate: "2026-12-01T03:00:00Z",
+                endDate: "2027-01-12T03:00:00Z",
                 banner: true
             },
             {
                 id: "zzz_016",
                 name: "Channel W-Engine",
-                endDate: "2026-12-01T03:00:00Z",
+                endDate: "2027-01-12T03:00:00Z",
                 banner: true
             },
             {
                 id: "zzz_017",
                 name: "Channel W-Engine 2",
-                endDate: "2026-12-01T03:00:00Z",
+                endDate: "2027-01-12T03:00:00Z",
                 banner: true
             }
         ]
@@ -340,7 +345,12 @@ const eventDatabase = {
                 id: "ark_005",
                 name: "I Dream of Honey Waffles",
                 endDate: "2027-01-06T22:00:00Z"
-            },           
+            },
+            {
+                id: "ark_006",
+                name: "Monumental Revelation: Tyranny",
+                endDate: "2026-12-23T09:00:00Z"
+            },             
              // Trial
             {
                 id: "ark_007",
@@ -383,7 +393,32 @@ const eventDatabase = {
                 endDate: "2026-09-08T07:00:00Z"
             }
         ],
-        events: [           
+        events: [
+             {
+                id: "dna_001",
+                name: "Into Slumber",
+                endDate: "2027-01-11T16:00:00Z"
+            },
+            {
+                id: "dna_002",
+                name: "Resonant Orisons",
+                endDate: "2027-01-11T16:00:00Z"
+            },
+            {
+                id: "dna_003",
+                name: "Operation Mischief",
+                endDate: "2027-01-11T16:00:00Z"
+            },
+             {
+                id: "dna_004",
+                name: "A Fool's Farce",
+                endDate: "2027-01-11T16:00:00Z"
+            },
+            {
+                id: "dna_005",
+                name: "Vibrant Strokes",
+                endDate: "2027-01-11T16:00:00Z"
+            },                     
             {
                 id: "dna_006",
                 name: "Atelier of Candy Dreams",
@@ -392,36 +427,36 @@ const eventDatabase = {
             {
                 id: "dna_009",
                 name: "Where the Whistle Calls",
-                endDate: "2026-12-05T21:00:00Z"
+                endDate: "2027-01-11T16:00:00Z"
             },            
             {
                 id: "dna_011",
-                name: "Immersive Theatre Ensemble Act",
-                endDate: "2026-12-03T16:00:00Z"
+                name: "Immersive Theatre Legends of the Brave",
+                endDate: "2026-12-22T09:00:00Z"
             },                        
             {
                 id: "dna_014",
                 name: "Treasure Hunt Trials",
-                endDate: "2026-12-01T04:00:00Z"
+                endDate: "2027-01-12T04:00:00Z"
             },    
             {
                 id: "dna_017",
                 name: "Phoxhunter Summit",
                 endDate: "2026-12-05T04:00:00Z"
-            } /* , 
+            }, 
             // Banner 
             {
                 id: "dna_018",
                 name: "Event Esclusive",
-                endDate: "2026-11-30T16:00:00Z",
+                endDate: "2027-01-11T16:00:00Z",
                 banner: true
             },
             {
                 id: "dna_019",
                 name: "Limited-Time Rerun",
-                endDate: "2026-11-30T16:00:00Z",
+                endDate: "2027-01-11T16:00:00Z",
                 banner: true
-            }  */
+            }
         ]
     },
     nte: {
@@ -442,7 +477,7 @@ const eventDatabase = {
             {
                 id: "nte_002",
                 name: "Beyond the Rails (Period)",
-                endDate: "2026-12-02T21:00:00Z"
+                endDate: "2026-12-16T21:00:00Z"
             },
             {
                 id: "nte_003",
@@ -459,21 +494,16 @@ const eventDatabase = {
                 name: "City Logistics",
                 endDate: "2026-12-22T22:00:00Z"
             },
-            {
+             {
                 id: "nte_006",
-                name: "Hunter's Crucible: Breakthrough",
+                name: "Tycoon's Deck",
                 endDate: "2026-12-22T22:00:00Z"
             },
             {
                 id: "nte_007",
-                name: "Dialing Perks",
-                endDate: "2026-12-01T22:00:00Z"
-            },
-            {
-                id: "nte_008",
-                name: "Resolve Perks",
-                endDate: "2026-12-01T22:00:00Z"
-            },           
+                name: "Hunter's Crucible: Breakthrough",
+                endDate: "2026-12-22T22:00:00Z"
+            },            
             {
                 id: "nte_010",
                 name: "Full Tank Ahead",
@@ -489,35 +519,45 @@ const eventDatabase = {
                 name: "Fishing Frenzy",
                 endDate: "2026-12-23T05:00:00Z"
             },
-            // Trial
             {
                 id: "nte_013",
+                name: "Fogshroud Perks",
+                endDate: "2026-12-22T22:00:00Z"
+            },
+            {
+                id: "nte_014",
+                name: "Readout Perks",
+                endDate: "2026-12-22T22:00:00Z"
+            },
+            // Trial
+            {
+                id: "nte_015",
                 name: "Market Opening Rehearsal",
-                endDate: "2026-12-01T22:00:00Z"
+                endDate: "2026-12-22T22:00:00Z"
             },
             // Banner
             {
-                id: "nte_014",
-                name: "Android Dreams",
-                endDate: "2026-12-01T22:00:00Z",
-                banner: true
-            },
-            {
-                id: "nte_015",
-                name: "Before the Dawn",
-                endDate: "2026-12-01T22:00:00Z",
-                banner: true
-            },
-            {
                 id: "nte_016",
-                name: "Echo Special",
-                endDate: "2026-12-01T22:00:00Z",
+                name: "Offline Equations",
+                endDate: "2026-12-22T22:00:00Z",
                 banner: true
             },
             {
                 id: "nte_017",
+                name: "Forsaken Path",
+                endDate: "2026-12-22T22:00:00Z",
+                banner: true
+            },
+            {
+                id: "nte_018",
+                name: "Echo Special",
+                endDate: "2026-12-22T22:00:00Z",
+                banner: true
+            },
+            {
+                id: "nte_019",
                 name: "Resolve Special",
-                endDate: "2026-12-01T22:00:00Z",
+                endDate: "2026-12-22T22:00:00Z",
                 banner: true
             }
         ]
@@ -532,6 +572,11 @@ const eventDatabase = {
             } */
         ],
         events: [
+             {
+                id: "rev_001",
+                name: "A Flowing Feast (Rerun)",
+                endDate: "2026-12-14T10:00:00Z"
+            },
                         {
                 id: "rev_002",
                 name: "Rekindled! Games of the Summer-Gold Sea",
@@ -541,7 +586,12 @@ const eventDatabase = {
                 id: "rev_003",
                 name: "Musae's Arcade",
                 endDate: "2026-12-17T10:00:00Z"
-            },            
+            },
+            {
+                id: "rev_004",
+                name: "Of All Ripples, the Quietest",
+                endDate: "2026-12-17T10:00:00Z"
+            },             
             {
                 id: "rev_005",
                 name: "Limbo",
@@ -550,11 +600,16 @@ const eventDatabase = {
             {
                 id: "rev_006",
                 name: "Lucidscape",
-                endDate: "2026-12-01T10:00:00Z"
+                endDate: "2027-01-01T10:00:00Z"
             },
             {
                 id: "rev_007",
                 name: "Focused Flashback",
+                endDate: "2026-12-17T10:00:00Z"
+            },
+            {
+                id: "rev_008",
+                name: "Chamber of Sounds",
                 endDate: "2026-12-17T10:00:00Z"
             },            
             // Banner           
@@ -566,12 +621,18 @@ const eventDatabase = {
             },
             {
                 id: "rev_018",
-                name: "The Brilliance Within",
-                endDate: "2026-12-01T10:00:00Z",
+                name: "Boon of the Water",
+                endDate: "2026-12-17T10:00:00Z",
+                banner: true
+            },
+             {
+                id: "rev_019",
+                name: "Deciphering Reality",
+                endDate: "2026-12-15T10:00:00Z",
                 banner: true
             },
             {
-                id: "rev_019",
+                id: "rev_020",
                 name: "Ripples on the Water",
                 endDate: "2026-12-17T10:00:00Z",
                 banner: true
@@ -622,40 +683,40 @@ const eventDatabase = {
                 id: "wuwa_007",
                 name: "Hazard Revisited",
                 endDate: "2026-12-07T03:00:00Z"
+            },    
+            {
+                id: "wuwa_010",
+                name: "Dreamfield Odyssey",
+                endDate: "2026-12-21T03:00:00Z"
             },
             {
-                id: "wuwa_008",
-                name: "Lahai-Roi Blocks: Turnabout",
-                endDate: "2026-12-03T03:00:00Z"
-            },
-            {
-                id: "wuwa_009",
-                name: "Bountiful Crescendo",
-                endDate: "2026-12-03T03:00:00Z"
+                id: "wuwa_011",
+                name: "Lollo Campaign: Groundwork",
+                endDate: "2026-12-17T03:00:00Z"
             },
             // Trial                    
             {
                 id: "wuwa_013",
                 name: "Acendant Aces",
-                endDate: "2026-12-03T09:00:00Z"
+                endDate: "2026-12-21T11:00:00Z"
             },
             // Banner
             {
                 id: "wuwa_014",
                 name: "Featured Resonator Convene",
-                endDate: "2026-12-03T09:00:00Z",
+                endDate: "2026-12-21T11:00:00Z",
                 banner: true
             },
             {
                 id: "wuwa_015",
                 name: "Featured Resonator Convene Rerun",
-                endDate: "2026-12-03T09:00:00Z",
+                endDate: "2026-12-21T11:00:00Z",
                 banner: true
             },
             {
                 id: "wuwa_016",
                 name: "Featured Resonator Convene Rerun 2",
-                endDate: "2026-12-03T09:00:00Z",
+                endDate: "2026-12-21T11:00:00Z",
                 banner: true
             },
             {
@@ -667,19 +728,19 @@ const eventDatabase = {
             {
                 id: "wuwa_018",
                 name: "Featured Weapon Convene",
-                endDate: "2026-12-03T09:00:00Z",
+                endDate: "2026-12-21T11:00:00Z",
                 banner: true
             },
             {
                 id: "wuwa_019",
                 name: "Featured Weapon Convene Rerun",
-                endDate: "2026-12-03T09:00:00Z",
+                endDate: "2026-12-21T11:00:00Z",
                 banner: true
             },
             {
                 id: "wuwa_020",
                 name: "Featured Weapon Convene Rerun 2",
-                endDate: "2026-12-03T09:00:00Z",
+                endDate: "2026-12-21T11:00:00Z",
                 banner: true
             },
             {
