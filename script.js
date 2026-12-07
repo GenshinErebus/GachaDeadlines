@@ -65,12 +65,7 @@ const eventDatabase = {
                 id: "gi_007",
                 name: "The Grand Defense: Defy the Unjust Judgement",
                 endDate: "2026-12-15T22:00:00Z"
-            },
-            {
-                id: "gi_008",
-                name: "Heated Battle Mode: Sprinting Stratagems",
-                endDate: "2026-12-07T03:00:00Z"
-            },
+            },           
             {
                 id: "gi_009",
                 name: "Imaginarium Theater (Period)",
@@ -85,12 +80,12 @@ const eventDatabase = {
                 id: "gi_011",
                 name: "Encounter: Interlude of the Long Journey",
                 endDate: "2026-12-15T14:00:00Z"
-            },            
-            {
-                id: "gi_013",
-                name: "Frames of Fierce Splendor",
-                endDate: "2026-12-07T03:00:00Z"
             },
+            {
+                id: "gi_012",
+                name: "Ley Line Overflow",
+                endDate: "2026-12-14T03:00:00Z"
+            },               
             // Trial
             {
                 id: "gi_017",
@@ -167,7 +162,7 @@ const eventDatabase = {
             {
                 id: "hsr_007",
                 name: "Currency Wars: Voyage Into the Canvas (Period)",
-                endDate: "2026-12-07T03:00:00Z"
+                endDate: "2026-12-14T03:00:00Z"
             },
             {
                 id: "hsr_008",
@@ -182,7 +177,7 @@ const eventDatabase = {
             {
                 id: "hsr_010",
                 name: "Divergent Universe: Arcadian Chronicles (Period)",
-                endDate: "2026-12-07T03:00:00Z"
+                endDate: "2026-12-14T03:00:00Z"
             },
             {
                 id: "hsr_011",
@@ -438,12 +433,7 @@ const eventDatabase = {
                 id: "dna_014",
                 name: "Treasure Hunt Trials",
                 endDate: "2027-01-12T04:00:00Z"
-            },    
-            {
-                id: "dna_017",
-                name: "Phoxhunter Summit",
-                endDate: "2026-12-05T04:00:00Z"
-            }, 
+            },                
             // Banner 
             {
                 id: "dna_018",
@@ -511,8 +501,8 @@ const eventDatabase = {
             },
             {
                 id: "nte_011",
-                name: "Gold Clash",
-                endDate: "2026-12-07T04:00:00Z"
+                name: "Fons Rush",
+                endDate: "2026-12-14T04:00:00Z"
             },
             {
                 id: "nte_012",
@@ -682,8 +672,13 @@ const eventDatabase = {
             {
                 id: "wuwa_007",
                 name: "Hazard Revisited",
-                endDate: "2026-12-07T03:00:00Z"
-            },    
+                endDate: "2027-01-04T03:00:00Z"
+            },
+            {
+                id: "wuwa_008",
+                name: "Whither the Wind",
+                endDate: "2026-12-21T03:00:00Z"
+            },       
             {
                 id: "wuwa_010",
                 name: "Dreamfield Odyssey",
