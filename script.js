@@ -242,6 +242,11 @@ const eventDatabase = {
                 id: "zzz_001",
                 name: "Lost in a Theatrical Dream",
                 endDate: "2027-01-12T03:00:00Z"
+            },
+            {
+                id: "zzz_002",
+                name: "Speak Your Mind Tea Party!",
+                endDate: "2027-01-04T03:00:00Z"
             },           
             {
                 id: "zzz_003",
@@ -345,10 +350,15 @@ const eventDatabase = {
                 id: "ark_006",
                 name: "Monumental Revelation: Tyranny",
                 endDate: "2026-12-23T09:00:00Z"
-            },             
+            },
+             {
+                id: "ark_007",
+                name: "Sanity Supply",
+                endDate: "2026-12-16T09:00:00Z"
+            },                
              // Trial
             {
-                id: "ark_007",
+                id: "ark_012",
                 name: "Combat Drills",
                 endDate: "2026-12-23T17:00:00Z"
             },           
@@ -418,7 +428,12 @@ const eventDatabase = {
                 id: "dna_006",
                 name: "Atelier of Candy Dreams",
                 endDate: "2026-12-21T16:00:00Z"
-            },           
+            },
+            {
+                id: "dna_007",
+                name: "Bountiful Day",
+                endDate: "2026-12-17T04:00:00Z"
+            },             
             {
                 id: "dna_009",
                 name: "Where the Whistle Calls",
@@ -493,7 +508,12 @@ const eventDatabase = {
                 id: "nte_007",
                 name: "Hunter's Crucible: Breakthrough",
                 endDate: "2026-12-22T22:00:00Z"
-            },            
+            },
+            {
+                id: "nte_008",
+                name: "Magic Lucky Flip",
+                endDate: "2026-12-23T05:00:00Z"
+            },             
             {
                 id: "nte_010",
                 name: "Full Tank Ahead",
@@ -601,7 +621,17 @@ const eventDatabase = {
                 id: "rev_008",
                 name: "Chamber of Sounds",
                 endDate: "2026-12-17T10:00:00Z"
-            },            
+            },
+            {
+                id: "rev_009",
+                name: "A Glimpse of the Legend",
+                endDate: "2026-12-17T10:00:00Z"
+            },
+            {
+                id: "rev_010",
+                name: "The Gatekeeper's Footnotes",
+                endDate: "2026-12-17T10:00:00Z"
+            },                 
             // Banner           
             {
                 id: "rev_017",
