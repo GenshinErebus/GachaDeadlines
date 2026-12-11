@@ -448,7 +448,12 @@ const eventDatabase = {
                 id: "dna_014",
                 name: "Treasure Hunt Trials",
                 endDate: "2027-01-12T04:00:00Z"
-            },                
+            },
+            {
+                id: "dna_015",
+                name: "Starry Sojourn",
+                endDate: "2026-12-28T16:00:00Z"
+            },                 
             // Banner 
             {
                 id: "dna_018",
