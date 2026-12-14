@@ -70,22 +70,12 @@ const eventDatabase = {
                 id: "gi_009",
                 name: "Imaginarium Theater (Period)",
                 endDate: "2027-01-01T03:00:00Z"
-            },
-            {
-                id: "gi_010",
-                name: "Wonderland Treasures: Polyphonic Harmony",
-                endDate: "2026-12-14T03:00:00Z"
-            },
+            },           
             {
                 id: "gi_011",
                 name: "Encounter: Interlude of the Long Journey",
                 endDate: "2026-12-15T14:00:00Z"
-            },
-            {
-                id: "gi_012",
-                name: "Ley Line Overflow",
-                endDate: "2026-12-14T03:00:00Z"
-            },               
+            },                   
             // Trial
             {
                 id: "gi_017",
@@ -147,7 +137,7 @@ const eventDatabase = {
             {
                 id: "hsr_004",
                 name: "Memory of Chaos (Period)",
-                endDate: "2026-12-14T03:00:00Z"
+                endDate: "2027-01-25T03:00:00Z"
             },
             {
                 id: "hsr_005",
@@ -162,7 +152,7 @@ const eventDatabase = {
             {
                 id: "hsr_007",
                 name: "Currency Wars: Voyage Into the Canvas (Period)",
-                endDate: "2026-12-14T03:00:00Z"
+                endDate: "2026-12-21T03:00:00Z"
             },
             {
                 id: "hsr_008",
@@ -177,7 +167,7 @@ const eventDatabase = {
             {
                 id: "hsr_010",
                 name: "Divergent Universe: Arcadian Chronicles (Period)",
-                endDate: "2026-12-14T03:00:00Z"
+                endDate: "2026-12-21T03:00:00Z"
             },
             {
                 id: "hsr_011",
@@ -257,7 +247,12 @@ const eventDatabase = {
                 id: "zzz_004",
                 name: "Opening Act: Enter the Knight",
                 endDate: "2027-01-13T03:00:00Z"
-            },           
+            },
+            {
+                id: "zzz_005",
+                name: "Advanced Bounty: Area Patrol",
+                endDate: "2026-12-19T03:00:00Z"
+            },            
             {
                 id: "zzz_006",
                 name: "Enigma of the Labyrinth: Auction Tycoon",
@@ -523,12 +518,7 @@ const eventDatabase = {
                 id: "nte_010",
                 name: "Full Tank Ahead",
                 endDate: "2026-12-22T22:00:00Z"
-            },
-            {
-                id: "nte_011",
-                name: "Fons Rush",
-                endDate: "2026-12-14T04:00:00Z"
-            },
+            },           
             {
                 id: "nte_012",
                 name: "Fishing Frenzy",
@@ -586,17 +576,7 @@ const eventDatabase = {
                 endDate: "2026-09-24T15:00:00Z"
             } */
         ],
-        events: [
-             {
-                id: "rev_001",
-                name: "A Flowing Feast (Rerun)",
-                endDate: "2026-12-14T10:00:00Z"
-            },
-                        {
-                id: "rev_002",
-                name: "Rekindled! Games of the Summer-Gold Sea",
-                endDate: "2026-12-14T10:00:00Z"
-            },
+        events: [                     
             {
                 id: "rev_003",
                 name: "Musae's Arcade",
@@ -713,7 +693,12 @@ const eventDatabase = {
                 id: "wuwa_008",
                 name: "Whither the Wind",
                 endDate: "2026-12-21T03:00:00Z"
-            },       
+            },
+            {
+                id: "wuwa_009",
+                name: "Chord Cleansing",
+                endDate: "2026-12-21T03:00:00Z"
+            },         
             {
                 id: "wuwa_010",
                 name: "Dreamfield Odyssey",
