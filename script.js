@@ -35,22 +35,12 @@ const eventDatabase = {
                 id: "gi_001",
                 name: "The Grand Defense: Defy the Unjust Judgement",
                 endDate: "2026-12-15T22:00:00Z"
-            },
-            {
-                id: "gi_002",
-                name: "Hour of Ruin",
-                endDate: "2026-12-15T14:00:00Z"
-            },
+            },            
             {
                 id: "gi_003",
                 name: "Where Kristall Roots Run Deep",
                 endDate: "2027-01-26T14:00:00Z"
-            },
-            {
-                id: "gi_004",
-                name: "Stygian Onslaught",
-                endDate: "2026-12-15T03:00:00Z"
-            },
+            },            
             {
                 id: "gi_005",
                 name: "To Temper Thyself and Journey Far",
@@ -70,12 +60,7 @@ const eventDatabase = {
                 id: "gi_009",
                 name: "Imaginarium Theater (Period)",
                 endDate: "2027-01-01T03:00:00Z"
-            },           
-            {
-                id: "gi_011",
-                name: "Encounter: Interlude of the Long Journey",
-                endDate: "2026-12-15T14:00:00Z"
-            },                   
+            } /*,             
             // Trial
             {
                 id: "gi_017",
@@ -106,7 +91,7 @@ const eventDatabase = {
                 name: "Chronicled Wish",
                 endDate: "2026-12-15T14:00:00Z",
                 banner: true
-            }
+            } */
         ]
     },
     hsr: {
@@ -629,13 +614,7 @@ const eventDatabase = {
                 name: "Boon of the Water",
                 endDate: "2026-12-17T10:00:00Z",
                 banner: true
-            },
-             {
-                id: "rev_019",
-                name: "Deciphering Reality",
-                endDate: "2026-12-15T10:00:00Z",
-                banner: true
-            },
+            },             
             {
                 id: "rev_020",
                 name: "Ripples on the Water",

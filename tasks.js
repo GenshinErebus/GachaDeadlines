@@ -12,7 +12,8 @@ const GAMES_LIST = [
     "Duet Night Abyss",
     "Neverness To Everness",
     "Reverse 1999",
-    "Wuthering Waves"
+    "Wuthering Waves",
+    "Silver Palace"
 ];
 
 /**
@@ -179,6 +180,12 @@ const ENERGY_GAMES = {
         maxEnergy: 240,
         regenPerMinute: 1 / 6,
         storedKey: "energy_wuthering"
+    },
+    palace: {
+        name: "Silver Palace",
+        maxEnergy: 240,
+        regenPerMinute: 1 / 6,
+        storedKey: "energy_palace"
     }
 };
 
