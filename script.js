@@ -10,7 +10,8 @@ const serverResets = {
     duet: { asia: "21:00", eu: "04:00", na: "10:00" },
     nte: { asia: "21:00", eu: "04:00", na: "10:00" },
     reverse1999: { asia: "10:00", eu: "10:00", na: "10:00" },
-    wuwa: { asia: "20:00", eu: "03:00", na: "09:00" }
+    wuwa: { asia: "20:00", eu: "03:00", na: "09:00" },
+    silver: { asia: "20:00", eu: "03:00", na: "09:00" }
 };
 
 /* Global timer intervals */
@@ -33,9 +34,14 @@ const eventDatabase = {
         events: [
             {
                 id: "gi_001",
-                name: "The Grand Defense: Defy the Unjust Judgement",
-                endDate: "2026-12-15T22:00:00Z"
-            },            
+                name: "The World She Loves",
+                endDate: "2027-01-26T14:00:00Z"
+            },
+            {
+                id: "gi_002",
+                name: "Spiral Abyss",
+                endDate: "2027-01-16T03:00:00Z"
+            },                          
             {
                 id: "gi_003",
                 name: "Where Kristall Roots Run Deep",
@@ -45,53 +51,42 @@ const eventDatabase = {
                 id: "gi_005",
                 name: "To Temper Thyself and Journey Far",
                 endDate: "2027-01-25T03:00:00Z"
-            },
-            {
-                id: "gi_006",
-                name: "Spiral Abyss",
-                endDate: "2026-12-16T03:00:00Z"
-            },
-            {
-                id: "gi_007",
-                name: "The Grand Defense: Defy the Unjust Judgement",
-                endDate: "2026-12-15T22:00:00Z"
-            },           
+            },                     
             {
                 id: "gi_009",
                 name: "Imaginarium Theater (Period)",
                 endDate: "2027-01-01T03:00:00Z"
-            } /*,             
+            },
+            {
+                id: "gi_010",
+                name: "Wonderland Treasures: A Game of Formation and Finesse",
+                endDate: "2027-01-25T03:00:00Z"
+            },             
             // Trial
             {
                 id: "gi_017",
                 name: "Test Run",
-                endDate: "2026-12-15T14:00:00Z"
+                endDate: "2027-01-05T17:00:00Z"
             },
             // Banner
             {
                 id: "gi_018",
                 name: "Character Event Wish",
-                endDate: "2026-12-15T14:00:00Z",
+                endDate: "2027-01-05T17:00:00Z",
                 banner: true
             },
             {
                 id: "gi_019",
                 name: "Character Event Wish-2",
-                endDate: "2026-12-15T14:00:00Z",
+                endDate: "2027-01-05T17:00:00Z",
                 banner: true
             },
             {
                 id: "gi_020",
                 name: "Weapon Event Wish",
-                endDate: "2026-12-15T14:00:00Z",
+                endDate: "2027-01-05T17:00:00Z",
                 banner: true
             },
-            {
-                id: "gi_021",
-                name: "Chronicled Wish",
-                endDate: "2026-12-15T14:00:00Z",
-                banner: true
-            } */
         ]
     },
     hsr: {
@@ -330,12 +325,7 @@ const eventDatabase = {
                 id: "ark_006",
                 name: "Monumental Revelation: Tyranny",
                 endDate: "2026-12-23T09:00:00Z"
-            },
-             {
-                id: "ark_007",
-                name: "Sanity Supply",
-                endDate: "2026-12-16T09:00:00Z"
-            },                
+            },                         
              // Trial
             {
                 id: "ark_012",
@@ -346,27 +336,27 @@ const eventDatabase = {
             {
                 id: "ark_013",
                 name: "Chartered Headhunting",
-                endDate: "2026-12-23T03:00:00Z",
+                endDate: "2026-12-24T03:00:00Z",
                 banner: true
-            },
+            }, /*
             {
                 id: "ark_014",
                 name: "RE-Factor Headhunting",
                 endDate: "2026-12-16T03:00:00Z",
                 banner: true
-            },
+            }, */
             {
                 id: "ark_015",
                 name: "Seal of Jade Issue",
-                endDate: "2026-12-23T03:00:00Z",
+                endDate: "2026-12-24T03:00:00Z",
                 banner: true
-            },
+            },  /*
             {
                 id: "ark_016",
                 name: "RE-Factor Issue",
                 endDate: "2026-12-16T03:00:00Z",
                 banner: true
-            },
+            }, */
         ]
     },
     duet: {
@@ -575,7 +565,7 @@ const eventDatabase = {
             {
                 id: "rev_005",
                 name: "Limbo",
-                endDate: "2026-12-16T10:00:00Z"
+                endDate: "2027-01-16T10:00:00Z"
             },
             {
                 id: "rev_006",
@@ -744,7 +734,63 @@ const eventDatabase = {
                 banner: true
             },
         ]
-    }
+    },
+    silver: {
+        name: "Silver Palace",
+        maintenance: [
+            {
+                id: "silver_maint_001",
+                startDate: "2026-09-01T22:00:00Z",
+                endDate: "2026-09-02T04:00:00Z"
+            }
+        ],
+        events: [
+            {
+                id: "silver_001",
+                name: "Opening Sign-In",
+                endDate: "2027-01-24T03:00:00Z"
+            },
+           {
+                id: "silver_002",
+                name: "Starlight Gleaning",
+                endDate: "2027-01-24T22:00:00Z"
+            },
+            {
+                id: "silver_003",
+                name: "Major Cases",
+                endDate: "2027-01-24T22:00:00Z"
+            },
+            {
+                id: "silver_004",
+                name: "Curios Deduction",
+                endDate: "2027-01-24T22:00:00Z"
+            },
+            {
+                id: "silver_005",
+                name: "Private Requests",
+                endDate: "2027-01-24T22:00:00Z"
+            },     
+             // Trial
+            {
+                id: "silver_006",
+                name: "Partner Debut",
+                endDate: "2027-01-04T11:00:00Z"
+            },           
+            // Banner
+            {
+                id: "silver_007",
+                name: "The Ant's Revenge",
+                endDate: "2027-01-04T11:00:00Z",
+                banner: true
+            },
+             {
+                id: "silver_008",
+                name: "Her Heart, the Flames Within",
+                endDate: "2027-01-04T11:00:00Z",
+                banner: true
+            },
+        ]
+    },
 };
 
 // Initialize on DOM load
@@ -1210,7 +1256,7 @@ function getGameOffset() {
     if (!select) return 0;
     const gameKey = select.value;
 
-    if (gameKey === 'genshin' || gameKey === 'hsr' || gameKey === 'zzz' || gameKey === 'nte' || gameKey === 'wuwa') {
+    if (gameKey === 'genshin' || gameKey === 'hsr' || gameKey === 'zzz' || gameKey === 'nte' || gameKey === 'wuwa'|| gameKey === 'silver') {
         if (currentRegion === 'asia') return -7;
         if (currentRegion === 'na') return 6;
     }
