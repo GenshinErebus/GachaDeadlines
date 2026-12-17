@@ -67,6 +67,14 @@
         ticketName: 'Radiant Tide / Forging Tide',
         currencyName: 'Astrite',
         ratio: 160
+      },
+      {
+        id: 'silver',
+        emoji: '🕵️',
+        name: 'Silver Palace',
+        ticketName: 'Judgement Shot / Deduction Shot',
+        currencyName: 'Reactor Crystal',
+        ratio: 160
       }
     ];
 

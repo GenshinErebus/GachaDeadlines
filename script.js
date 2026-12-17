@@ -237,7 +237,12 @@ const eventDatabase = {
                 id: "zzz_006",
                 name: "Enigma of the Labyrinth: Auction Tycoon",
                 endDate: "2027-01-13T03:00:00Z"
-            },          
+            },
+            {
+                id: "zzz_007",
+                name: "Unbelievable Heart",
+                endDate: "2027-01-04T03:00:00Z"
+            },            
             {
                 id: "zzz_009",
                 name: "Potential Hypothesis: Thundering Feather",
@@ -311,11 +316,11 @@ const eventDatabase = {
                 name: "Array Building: Mend the Old Gash",
                 endDate: "2027-01-06T22:00:00Z"
             },
-            {
+             {
                 id: "ark_004",
-                name: "Echoes of War (Session)",
-                endDate: "2026-12-16T17:00:00Z"
-            },           
+                name: "Lucky Carrot's Games of Wonder",
+                endDate: "2027-01-06T22:00:00Z"
+            },                   
             {
                 id: "ark_005",
                 name: "I Dream of Honey Waffles",
@@ -325,7 +330,22 @@ const eventDatabase = {
                 id: "ark_006",
                 name: "Monumental Revelation: Tyranny",
                 endDate: "2026-12-23T09:00:00Z"
-            },                         
+            },
+            {
+                id: "ark_007",
+                name: "Worker's Guards: Roll Call",
+                endDate: "2027-01-06T22:00:00Z"
+            },
+            {
+                id: "ark_008",
+                name: "RISE! MEGA ARENA!",
+                endDate: "2027-01-06T22:00:00Z"
+            },
+             {
+                id: "ark_009",
+                name: "Echoes of War (Session)",
+                endDate: "2027-01-06T22:00:00Z"
+            },                           
              // Trial
             {
                 id: "ark_012",
@@ -401,8 +421,8 @@ const eventDatabase = {
             },
             {
                 id: "dna_007",
-                name: "Bountiful Day",
-                endDate: "2026-12-17T04:00:00Z"
+                name: "Starry Gleanings I",
+                endDate: "2026-12-28T16:00:00Z"
             },             
             {
                 id: "dna_009",
@@ -457,7 +477,7 @@ const eventDatabase = {
             {
                 id: "nte_002",
                 name: "Beyond the Rails (Period)",
-                endDate: "2026-12-16T21:00:00Z"
+                endDate: "2026-12-30T21:00:00Z"
             },
             {
                 id: "nte_003",
@@ -553,62 +573,62 @@ const eventDatabase = {
         ],
         events: [                     
             {
+                id: "rev_001",
+                name: "PA GURVY PORTHAUR?",
+                endDate: "2027-01-25T10:00:00Z"
+            },
+            {
+                id: "rev_002",
+                name: "Critters Fry-Day",
+                endDate: "2027-01-28T10:00:00Z"
+            },
+            {
                 id: "rev_003",
-                name: "Musae's Arcade",
-                endDate: "2026-12-17T10:00:00Z"
+                name: "The Sky once Young",
+                endDate: "2027-01-28T10:00:00Z"
             },
             {
                 id: "rev_004",
-                name: "Of All Ripples, the Quietest",
-                endDate: "2026-12-17T10:00:00Z"
-            },             
-            {
-                id: "rev_005",
-                name: "Limbo",
-                endDate: "2027-01-16T10:00:00Z"
-            },
-            {
-                id: "rev_006",
                 name: "Lucidscape",
                 endDate: "2027-01-01T10:00:00Z"
+            },         
+            {
+                id: "rev_005",
+                name: "Into Limbo",
+                endDate: "2027-01-16T10:00:00Z"
+            },
+           {
+                id: "rev_006",
+                name: "Mane's Bulletin",
+                endDate: "2027-01-28T10:00:00Z"
             },
             {
                 id: "rev_007",
-                name: "Focused Flashback",
-                endDate: "2026-12-17T10:00:00Z"
+                name: "Lights Among the Stars",
+                endDate: "2027-01-28T10:00:00Z"
             },
-            {
+             {
                 id: "rev_008",
-                name: "Chamber of Sounds",
-                endDate: "2026-12-17T10:00:00Z"
+                name: "Night of Endless Melodies",
+                endDate: "2027-01-28T10:00:00Z"
             },
-            {
-                id: "rev_009",
-                name: "A Glimpse of the Legend",
-                endDate: "2026-12-17T10:00:00Z"
-            },
-            {
-                id: "rev_010",
-                name: "The Gatekeeper's Footnotes",
-                endDate: "2026-12-17T10:00:00Z"
-            },                 
             // Banner           
             {
                 id: "rev_017",
                 name: "Event Banner",
-                endDate: "2026-12-17T10:00:00Z",
+                 endDate: "2027-01-28T10:00:00Z",
                 banner: true
             },
             {
                 id: "rev_018",
-                name: "Boon of the Water",
-                endDate: "2026-12-17T10:00:00Z",
+                name: "The Book of Whys",
+                endDate: "2026-12-29T10:00:00Z",
                 banner: true
             },             
             {
                 id: "rev_020",
                 name: "Ripples on the Water",
-                endDate: "2026-12-17T10:00:00Z",
+                endDate: "2027-01-28T10:00:00Z",
                 banner: true
             },
         ]
@@ -672,12 +692,7 @@ const eventDatabase = {
                 id: "wuwa_010",
                 name: "Dreamfield Odyssey",
                 endDate: "2026-12-21T03:00:00Z"
-            },
-            {
-                id: "wuwa_011",
-                name: "Lollo Campaign: Groundwork",
-                endDate: "2026-12-17T03:00:00Z"
-            },
+            },            
             // Trial                    
             {
                 id: "wuwa_013",
