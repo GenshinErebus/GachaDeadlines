@@ -46,7 +46,12 @@ const eventDatabase = {
                 id: "gi_003",
                 name: "Where Kristall Roots Run Deep",
                 endDate: "2027-01-26T14:00:00Z"
-            },            
+            },
+            {
+                id: "gi_004",
+                name: "A Study in Divergence",
+                endDate: "2026-12-28T03:00:00Z"
+            },              
             {
                 id: "gi_005",
                 name: "To Temper Thyself and Journey Far",
@@ -221,7 +226,7 @@ const eventDatabase = {
             {
                 id: "zzz_003",
                 name: "Deadly Assault (Period)",
-                endDate: "2026-12-18T03:00:00Z"
+                endDate: "2027-01-01T03:00:00Z"
             },
             {
                 id: "zzz_004",

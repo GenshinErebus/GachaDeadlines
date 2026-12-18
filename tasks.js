@@ -17,10 +17,26 @@ const GAMES_LIST = [
 ];
 
 /**
+ * Shift the "day boundary" by this many hours.
+ * The daily reset therefore happens at 02:00 instead of 00:00,
+ * the weekly reset Monday at 02:00 instead of Monday 00:00.
+ */
+const RESET_OFFSET_HOURS = 2;
+
+/**
+ * Current time shifted back by the reset offset.
+ * All period calculations (day/week) are based on this time.
+ */
+function getResetShiftedNow() {
+    return new Date(Date.now() - RESET_OFFSET_HOURS * 60 * 60 * 1000);
+}
+
+/**
  * Get today's date string in YYYY-MM-DD format
+ * Day changes at 02:00 instead of midnight
  */
 function getTodayString() {
-    const today = new Date();
+    const today = getResetShiftedNow();
     return today.getFullYear() + '-' +
         String(today.getMonth() + 1).padStart(2, '0') + '-' +
         String(today.getDate()).padStart(2, '0');
@@ -29,10 +45,10 @@ function getTodayString() {
 /**
  * Get the current week's identifier
  * Returns the date of the Monday of the current week (YYYY-MM-DD)
- * Resets when Monday 00:00 begins
+ * Week resets when Monday 02:00 begins
  */
 function getCurrentWeekString() {
-    const now = new Date();
+    const now = getResetShiftedNow();
     const day = now.getDay(); // 0 = Sunday, 1 = Monday, ...
     // Sunday (0) wraps back 6 days to the previous Monday
     const offsetToMonday = (day === 0) ? 6 : (day - 1);
@@ -60,13 +76,13 @@ function renderCard(container, game, type) {
     const periodKey = type === 'weekly' ? `week_${key}` : `date_${key}`;
 
     if (type === 'weekly') {
-        // Reset if the week is over (midnight Sunday → Monday)
+        // Reset if the week is over (Monday 02:00)
         const lastWeek = localStorage.getItem(periodKey);
         if (lastWeek !== getCurrentWeekString()) {
             localStorage.removeItem(`status_${key}_weekly`);
         }
     } else {
-        // Reset if midnight has passed since the last check-in
+        // Reset if the day is over (02:00 boundary)
         const lastCheckInDate = localStorage.getItem(periodKey);
         if (lastCheckInDate !== getTodayString()) {
             localStorage.removeItem(`status_${key}_daily`);
