@@ -232,12 +232,7 @@ const eventDatabase = {
                 id: "zzz_004",
                 name: "Opening Act: Enter the Knight",
                 endDate: "2027-01-13T03:00:00Z"
-            },
-            {
-                id: "zzz_005",
-                name: "Advanced Bounty: Area Patrol",
-                endDate: "2026-12-19T03:00:00Z"
-            },            
+            },                  
             {
                 id: "zzz_006",
                 name: "Enigma of the Labyrinth: Auction Tycoon",
