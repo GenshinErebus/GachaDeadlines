@@ -692,7 +692,12 @@ const eventDatabase = {
                 id: "wuwa_010",
                 name: "Dreamfield Odyssey",
                 endDate: "2026-12-21T03:00:00Z"
-            },            
+            },
+             {
+                id: "wuwa_011",
+                name: "Workers' Guards: Roll Call",
+                endDate: "2027-01-06T22:00:00Z"
+            },             
             // Trial                    
             {
                 id: "wuwa_013",
