@@ -343,29 +343,17 @@ const eventDatabase = {
                    
             // Banner
             {
-                id: "ark_013",
-                name: "Chartered Headhunting",
-                endDate: "2026-12-24T03:00:00Z",
-                banner: true
-            }, /*
-            {
                 id: "ark_014",
                 name: "RE-Factor Headhunting",
-                endDate: "2026-12-16T03:00:00Z",
+                endDate: "2027-01-06T22:00:00Z",
                 banner: true
-            }, */
-            {
-                id: "ark_015",
-                name: "Seal of Jade Issue",
-                endDate: "2026-12-24T03:00:00Z",
-                banner: true
-            },  /*
+            },  
             {
                 id: "ark_016",
                 name: "RE-Factor Issue",
-                endDate: "2026-12-16T03:00:00Z",
+                endDate: "2027-01-06T22:00:00Z",
                 banner: true
-            }, */
+            }, 
         ]
     },
     duet: {
