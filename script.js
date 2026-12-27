@@ -244,7 +244,12 @@ const eventDatabase = {
                 id: "zzz_007",
                 name: "Unbelievable Heart",
                 endDate: "2027-01-04T03:00:00Z"
-            },            
+            },
+            {
+                id: "zzz_008",
+                name: "Operation Maximum Decibels",
+                endDate: "2027-01-12T03:00:00Z"
+            },             
             {
                 id: "zzz_009",
                 name: "Potential Hypothesis: Thundering Feather",
@@ -259,7 +264,12 @@ const eventDatabase = {
                 id: "zzz_011",
                 name: "Return to Ridu: Dreams Reborn",
                 endDate: "2027-01-13T03:00:00Z"
-            },             
+            },
+              {
+                id: "zzz_012",
+                name: '"En-Nah" Into Your Lap',
+                endDate: "2027-01-12T03:00:00Z"
+            },              
             // Trial
             {
                 id: "zzz_013",
@@ -390,16 +400,31 @@ const eventDatabase = {
                 id: "dna_005",
                 name: "Vibrant Strokes",
                 endDate: "2027-01-11T16:00:00Z"
-            },                    
+            },
+             {
+                id: "dna_006",
+                name: "Bountiful Day",
+                endDate: "2026-12-31T04:00:00Z"
+            },                      
             {
                 id: "dna_007",
                 name: "Starry Gleanings I",
                 endDate: "2026-12-28T16:00:00Z"
+            },
+             {
+                id: "dna_008",
+                name: "Friendly Games",
+                endDate: "2027-01-04T16:00:00Z"
             },             
             {
                 id: "dna_009",
                 name: "Where the Whistle Calls",
                 endDate: "2027-01-11T16:00:00Z"
+            },
+             {
+                id: "dna_010",
+                name: "A Star for the Moon",
+                endDate: "2027-02-01T16:00:00Z"
             },            
             {
                 id: "dna_011",
@@ -568,6 +593,26 @@ const eventDatabase = {
                 id: "rev_009",
                 name: "Focused Flashback",
                 endDate: "2027-01-28T10:00:00Z"
+            },
+             {
+                id: "rev_010",
+                name: "A Snowflake Like No Other",
+                endDate: "2027-01-07T10:00:00Z"
+            },
+             {
+                id: "rev_011",
+                name: "Devotion of the Golden Thread",
+                endDate: "2027-01-28T10:00:00Z"
+            },
+             {
+                id: "rev_012",
+                name: "Art of Illumination",
+                endDate: "2027-01-28T10:00:00Z"
+            },
+             {
+                id: "rev_013",
+                name: "To Compose a Life",
+                endDate: "2027-01-07T10:00:00Z"
             },
             // Banner           
             {
