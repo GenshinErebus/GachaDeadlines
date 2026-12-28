@@ -46,12 +46,7 @@ const eventDatabase = {
                 id: "gi_003",
                 name: "Where Kristall Roots Run Deep",
                 endDate: "2027-01-26T14:00:00Z"
-            },
-            {
-                id: "gi_004",
-                name: "A Study in Divergence",
-                endDate: "2026-12-28T03:00:00Z"
-            },              
+            },                     
             {
                 id: "gi_005",
                 name: "To Temper Thyself and Journey Far",
@@ -137,12 +132,12 @@ const eventDatabase = {
             {
                 id: "hsr_006",
                 name: "Apocalyptic Shadow (Period)",
-                endDate: "2026-12-28T03:00:00Z"
+                endDate: "2027-02-08T03:00:00Z"
             },
             {
                 id: "hsr_007",
                 name: "Currency Wars: Voyage Into the Canvas (Period)",
-                endDate: "2026-12-28T03:00:00Z"
+                endDate: "2027-01-04T03:00:00Z"
             },           
             {
                 id: "hsr_009",
@@ -152,7 +147,7 @@ const eventDatabase = {
             {
                 id: "hsr_010",
                 name: "Divergent Universe: Arcadian Chronicles (Period)",
-                endDate: "2026-12-28T03:00:00Z"
+                endDate: "2027-01-04T03:00:00Z"
             },       
             // Trials
             {
@@ -317,7 +312,7 @@ const eventDatabase = {
                 id: "ark_001",
                 name: "Endmin! Let's Sort the Prezzies!",
                 endDate: "2027-01-06T22:00:00Z"
-            },
+            },           
             {
                 id: "ark_003",
                 name: "Array Building: Mend the Old Gash",
@@ -505,6 +500,11 @@ const eventDatabase = {
                 id: "nte_008",
                 name: "Wayfarer Perks",
                 endDate: "2027-01-12T22:00:00Z"
+            },
+            {
+                id: "nte_009",
+                name: "Stamina Recharge",
+                endDate: "2027-01-11T04:00:00Z"
             },
             // Trial
             {
