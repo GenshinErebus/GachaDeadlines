@@ -312,6 +312,11 @@ const eventDatabase = {
                 id: "ark_001",
                 name: "Endmin! Let's Sort the Prezzies!",
                 endDate: "2027-01-06T22:00:00Z"
+            },
+             {
+                id: "ark_002",
+                name: "Anniversary Monthly Pass",
+                endDate: "2027-02-01T09:00:00Z"
             },           
             {
                 id: "ark_003",
@@ -400,12 +405,8 @@ const eventDatabase = {
                 id: "dna_006",
                 name: "Bountiful Day",
                 endDate: "2026-12-31T04:00:00Z"
-            },                      
-            {
-                id: "dna_007",
-                name: "Starry Gleanings I",
-                endDate: "2026-12-28T16:00:00Z"
-            },
+            },                     
+           
              {
                 id: "dna_008",
                 name: "Friendly Games",
@@ -430,12 +431,7 @@ const eventDatabase = {
                 id: "dna_014",
                 name: "Treasure Hunt Trials",
                 endDate: "2027-01-12T04:00:00Z"
-            },
-            {
-                id: "dna_015",
-                name: "Starry Sojourn",
-                endDate: "2026-12-28T16:00:00Z"
-            },                 
+            },                       
             // Banner 
             {
                 id: "dna_018",
@@ -623,8 +619,8 @@ const eventDatabase = {
             },
             {
                 id: "rev_018",
-                name: "The Book of Whys",
-                endDate: "2026-12-29T10:00:00Z",
+                name: "Wirewalking in Zero Gravity",
+                endDate: "2027-01-12T10:00:00Z",
                 banner: true
             },
              {
