@@ -406,7 +406,11 @@ const eventDatabase = {
                 name: "Bountiful Day",
                 endDate: "2026-12-31T04:00:00Z"
             },                     
-           
+            {
+                id: "dna_007",
+                name: "Phoxhunter Summit (Group Stage)",
+                endDate: "2027-01-01T23:00:00Z"
+            },
              {
                 id: "dna_008",
                 name: "Friendly Games",
@@ -426,7 +430,12 @@ const eventDatabase = {
                 id: "dna_011",
                 name: "Immersive Theatre Legends of the Brave",
                 endDate: "2027-01-11T16:00:00Z"
-            },                        
+            },
+             {
+                id: "dna_012",
+                name: "Phoxhunter Summit (Rewards)",
+                endDate: "2027-01-16T16:00:00Z"
+            },                         
             {
                 id: "dna_014",
                 name: "Treasure Hunt Trials",
