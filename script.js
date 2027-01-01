@@ -46,7 +46,12 @@ const eventDatabase = {
                 id: "gi_003",
                 name: "Where Kristall Roots Run Deep",
                 endDate: "2027-01-26T14:00:00Z"
-            },                     
+            },
+            {
+                id: "gi_004",
+                name: "The Wind's Refrain, the Flower's Name",
+                endDate: "2027-01-18T03:00:00Z"
+            },                      
             {
                 id: "gi_005",
                 name: "To Temper Thyself and Journey Far",
@@ -264,34 +269,39 @@ const eventDatabase = {
                 id: "zzz_012",
                 name: '"En-Nah" Into Your Lap',
                 endDate: "2027-01-12T03:00:00Z"
-            },              
+            },
+             {
+                id: "zzz_013",
+                name: "Message From Afar",
+                endDate: "2027-01-12T03:00:00Z"
+            },                
             // Trial
             {
-                id: "zzz_013",
+                id: "zzz_014",
                 name: "The Final Callback",
                 endDate: "2027-01-12T03:00:00Z"
             },
             // Banner
             {
-                id: "zzz_014",
+                id: "zzz_015",
                 name: "Channel Exclusive",
                 endDate: "2027-01-12T03:00:00Z",
                 banner: true
             },
             {
-                id: "zzz_015",
+                id: "zzz_016",
                 name: "Channel Exclusive 2",
                 endDate: "2027-01-12T03:00:00Z",
                 banner: true
             },
             {
-                id: "zzz_016",
+                id: "zzz_017",
                 name: "Channel W-Engine",
                 endDate: "2027-01-12T03:00:00Z",
                 banner: true
             },
             {
-                id: "zzz_017",
+                id: "zzz_018",
                 name: "Channel W-Engine 2",
                 endDate: "2027-01-12T03:00:00Z",
                 banner: true
@@ -333,7 +343,11 @@ const eventDatabase = {
                 name: "I Dream of Honey Waffles",
                 endDate: "2027-01-06T22:00:00Z"
             },
-            
+             {
+                id: "ark_006",
+                name: "Pallid Anomaly Sign-In",
+                endDate: "2027-01-06T22:00:00Z"
+            },
             {
                 id: "ark_007",
                 name: "Worker's Guards: Roll Call",
@@ -348,7 +362,12 @@ const eventDatabase = {
                 id: "ark_009",
                 name: "Echoes of War (Session)",
                 endDate: "2027-01-06T22:00:00Z"
-            },                           
+            },
+            {
+                id: "ark_010",
+                name: "Sanity Supply",
+                endDate: "2027-01-06T22:00:00Z"
+            },                             
              // Trial
                    
             // Banner
@@ -403,8 +422,8 @@ const eventDatabase = {
             },
              {
                 id: "dna_006",
-                name: "Bountiful Day",
-                endDate: "2026-12-31T04:00:00Z"
+                name: "Covenant of Avian Spirit",
+                endDate: "2027-01-11T16:00:00Z"
             },                     
             {
                 id: "dna_007",
@@ -474,7 +493,7 @@ const eventDatabase = {
             {
                 id: "nte_002",
                 name: "Beyond the Rails (Period)",
-                endDate: "2026-12-30T21:00:00Z"
+                endDate: "2027-01-13T21:00:00Z"
             },
             {
                 id: "nte_003",
@@ -510,6 +529,11 @@ const eventDatabase = {
                 id: "nte_009",
                 name: "Stamina Recharge",
                 endDate: "2027-01-11T04:00:00Z"
+            },
+            {
+                id: "nte_010",
+                name: "Zero's Companion",
+                endDate: "2027-02-02T22:00:00Z"
             },
             // Trial
             {
@@ -803,22 +827,27 @@ const eventDatabase = {
                 id: "silver_005",
                 name: "Private Requests",
                 endDate: "2027-01-24T22:00:00Z"
-            },     
+            },
+             {
+                id: "silver_006",
+                name: "Handbook to Short Jaunts",
+                endDate: "2027-01-07T03:00:00Z"
+            },                 
              // Trial
             {
-                id: "silver_006",
+                id: "silver_007",
                 name: "Partner Debut",
                 endDate: "2027-01-04T11:00:00Z"
             },           
             // Banner
             {
-                id: "silver_007",
+                id: "silver_008",
                 name: "The Ant's Revenge",
                 endDate: "2027-01-04T11:00:00Z",
                 banner: true
             },
              {
-                id: "silver_008",
+                id: "silver_009",
                 name: "Her Heart, the Flames Within",
                 endDate: "2027-01-04T11:00:00Z",
                 banner: true
